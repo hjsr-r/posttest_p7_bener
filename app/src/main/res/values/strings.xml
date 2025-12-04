@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">posttest_p7</string>
+    <string name="tanggal_rilis">Tanggal Rilis</string>
+    <string name="judul_buku">Judul Buku</string>
+    <string name="judul_aja">judul aja</string>
+    <string name="judul_asli">judul asli</string>
+    <string name="tanggal_xx">tanggal xx</string>
+    <string name="deskripsi_buku_bla_bla">Deskripsi buku bla bla</string>
+    <string name="pages_xx">Pages: xx</string>
+</resources>
